@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(dir /s /b \"C:\\\\claude_projects\\\\f1-api\")",
+      "WebFetch(domain:docs.fastf1.dev)",
+      "WebFetch(domain:openf1.org)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:medium.com)",
+      "WebFetch(domain:api.openf1.org)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

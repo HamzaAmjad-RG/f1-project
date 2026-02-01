@@ -1,0 +1,100 @@
+.card {
+  background-color: var(--bg-secondary);
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid var(--border-color);
+  transition: border-color 0.2s;
+}
+
+.card:hover {
+  border-color: var(--accent-red);
+}
+
+.card.past {
+  opacity: 0.7;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.round {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.sprint {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--accent-purple);
+  background-color: rgba(160, 32, 240, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.location {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.date {
+  font-size: 14px;
+  color: var(--accent-red);
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.sessions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+}
+
+.session {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+.sessionName {
+  color: var(--text-secondary);
+}
+
+.sessionTime {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.replayButton {
+  display: block;
+  margin-top: 16px;
+  padding: 10px 16px;
+  background-color: var(--bg-tertiary);
+  color: var(--text-primary);
+  text-align: center;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.replayButton:hover {
+  background-color: var(--accent-red);
+}

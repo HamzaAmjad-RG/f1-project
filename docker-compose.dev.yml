@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: f1-api-backend-dev
+    ports:
+      - "8000:8000"
+    environment:
+      - OPENF1_BASE_URL=https://api.openf1.org/v1
+      - FASTF1_CACHE_DIR=/app/data/cache
+      - CORS_ORIGINS=["http://localhost:5173","http://localhost:3000"]
+    volumes:
+      - ./backend/app:/app/app
+      - f1_cache_dev:/app/data/cache
+      - f1_tracks_dev:/app/data/tracks
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+volumes:
+  f1_cache_dev:
+  f1_tracks_dev:

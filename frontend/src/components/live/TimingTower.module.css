@@ -1,0 +1,82 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.header {
+  display: flex;
+  padding: 12px 16px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-secondary);
+  background-color: var(--bg-tertiary);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.rows {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.row {
+  display: flex;
+  padding: 10px 16px;
+  font-size: 13px;
+  border-bottom: 1px solid var(--border-color);
+  transition: background-color 0.2s;
+}
+
+.row:hover {
+  background-color: var(--bg-tertiary);
+}
+
+.colPos {
+  width: 30px;
+  font-weight: 600;
+}
+
+.colDriver {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.teamColor {
+  width: 4px;
+  height: 16px;
+  border-radius: 2px;
+}
+
+.driverName {
+  font-weight: 500;
+}
+
+.colInterval {
+  width: 80px;
+  text-align: right;
+  color: var(--text-secondary);
+  font-family: monospace;
+}
+
+.colLap {
+  width: 80px;
+  text-align: right;
+  font-family: monospace;
+}
+
+.colLap.personalBest {
+  color: var(--accent-green);
+}
+
+.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
